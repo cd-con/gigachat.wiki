@@ -1,3 +1,4 @@
 # Welcome to the GigaChat wiki!
 
-It will be filled soon ⏲️
+#### GigaChat - simple chat plugin for SpongeForge.
+#### Select the section you need from the menu on the right.
